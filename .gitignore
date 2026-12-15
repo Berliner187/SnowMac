@@ -18,5 +18,8 @@ xcuserdata/
 # Temp preview artifacts
 preview/previewgen
 
+# Local release builds
+release/
+
 # Environment
 .gigatool/
