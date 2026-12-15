@@ -1,0 +1,22 @@
+# Build
+build/
+build-release/
+DerivedData/
+*.dSYM
+*.ipa
+*.dmg
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+
+# Environment
+.DS_Store
+*.xcscmblueprint
+
+# Temp preview artifacts
+preview/previewgen
+
+# Environment
+.gigatool/
